@@ -15,14 +15,13 @@ Trace.AI Desktop App brings powerful AI assistance directly to your Windows desk
 
 Download the latest version from the [Releases](https://github.com/di-7/Traceai-DA/releases) page.
 
-**Current Version**: v1.0.2
+**Current Version**: v1.0.5
 
 ## Installation
 
-1. Download `Trace.Ai Setup 1.0.2.zip` from the releases page
-2. Extract the zip file
-3. Run the installer
-4. Launch Trace.AI and start using it
+1. Download `Trace.Ai.Setup.1.0.5.exe` from the [Releases](https://github.com/di-7/Traceai-DA/releases) page
+2. Run the installer
+3. Launch Trace.AI and start using it
 
 ## Features
 
